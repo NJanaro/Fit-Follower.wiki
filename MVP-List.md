@@ -2,6 +2,8 @@
 ***
 Fit Follower (a Strava clone) is a fitness tracking app that allows its users to share their efforts on a social media feed that friends can then give "high-fives" and/or comment on.
 
+The timeframe laid out is to get the minimum functionality of each mvp up and running so that once the app is complete, time can be spent on polish and bonus functionality.
+
 **1. Hosting on Heroku (09/21/2020)**
 
 **2. Account creation, login, guest/test login, basic auth (09/21/2020, 1 day)**
