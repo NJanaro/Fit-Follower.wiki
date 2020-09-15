@@ -1,0 +1,58 @@
+``
+{
+entities: {  
+    user: {  
+     1: {  
+       id: 1,
+       username: FunnyFastFella,
+       imgUrl: https://www.google.com/url?sa=i&url=https%3A%2F%2Ftenor.com%2Fsearch%2Fim-here-gifs&psig=AOvVaw3KBAAbw0-W_wkSwNwZT5tb&ust=1600213670509000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLix8czq6esCFQAAAAAdAAAAABAD, 
+       workouts: [1, 2],
+       routes: []
+     },
+     2: {
+       id: 2,
+       username: BurgerAndFrys,
+       imgUrl: https://media0.giphy.com/media/5zbMgry8oQsvIaC0sU/200.gif, 
+       workouts: [3, 4, 5, 6, 7, 8],
+       routes: [1, 2]
+     }
+   },
+   workouts: {
+     1: {
+       id: 1,
+       user_id: 1,
+       title: "Getting off the couch", 
+       durration: integer,
+       distance: integer,
+       average speed: integer
+     },
+     2: {
+       id: 2,
+       user_id: 2,
+       title: "Feeling the wind in my hair", 
+       durration: integer,
+       distance: integer,
+       average speed: integer,
+       route: route_id (belongs to relationship is optional)
+     },  
+   routes: {
+     1: {
+       id: 1,
+       user_id: 2,
+       title: "One of my many routes", 
+       workouts: [1, 2] (has many relationship is optional)
+     }
+   }
+ },
+ ui: {
+     modal: sign-up,
+     loading: true/false,
+     infinite scroll: (bonus social media share of self and friends workouts)
+   },
+ errors: {
+     createAccount: ["missing required field/password too short/must be valid email"]
+     login: ["Incorrect username/password"],
+   },
+ session: { currentUserId: 1 }
+ }
+``
