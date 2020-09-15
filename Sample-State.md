@@ -21,7 +21,7 @@ entities: {
      1: {
        id: 1,
        user_id: 1,
-       title: "Getting off the couch", 
+       workout name: "Getting off the couch", 
        durration: integer,
        distance: integer,
        average speed: integer
@@ -29,7 +29,7 @@ entities: {
      2: {
        id: 2,
        user_id: 2,
-       title: "Feeling the wind in my hair", 
+       workout name: "Feeling the wind in my hair", 
        durration: integer,
        distance: integer,
        average speed: integer,
@@ -39,7 +39,7 @@ entities: {
      1: {
        id: 1,
        user_id: 2,
-       title: "One of my many routes", 
+       route name: "One of my many routes", 
        workouts: [1, 2] (has many relationship is optional)
      }
    }
