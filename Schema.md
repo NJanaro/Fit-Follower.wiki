@@ -19,7 +19,8 @@
 | route name  |   string  |      not null, unique |
 | created_at  | integer   |              not null |
 | updated_at  | integer   |             not null  |
-
+| route name  | string    |             optional  | 
+  
 ### Workouts
 
 | Column Name   | Data Type |               Details |
@@ -29,13 +30,6 @@
 | durration     |  integer  |              not null |
 | distance      |  integer  |              not null |
 | average speed |  integer  |              not null |
-
-### Routes Joins Table
-
-| Column Name | Data Type |               Details |
-|-------------|:---------:|----------------------:|
-| id          |  integer  | not null, primary key |
-| rout_id     |  integer  | not null, foreign key |
-| workout_id  |  integer  | not null, foreign key |
-
-
+| workout name  |  string   |              optional | 
+| route_id      |  integer  |  optional, foreign key|
+  
