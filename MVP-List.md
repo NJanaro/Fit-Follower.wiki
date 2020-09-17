@@ -19,8 +19,8 @@ The timeframe laid out is to get the minimum functionality of each mvp up and ru
 
 **4. Saving Workouts (09/24/2020, 2 days)**
 
-* Users will be able to manually input workout data via a form
-* Users will be able to upload workout data as a json object (upload data from other fitness apps)
+* Logged in users will be able to manually input workout data via a form
+* *bonus* Users will be able to upload workout data as a json object (upload data from other fitness apps)
 * *bonus* Offer sync abilities with other tracking apps. (simpler user experience)
 
 **5. Workout Feed (09/26/2020, 1 day)**
