@@ -19,7 +19,9 @@
 | route name  |   string  |      not null, unique |
 | created_at  | integer   |              not null |
 | updated_at  | integer   |             not null  |
-| route name  | string    |             optional  | 
+| description | string    |             optional  | 
+| activity    | string    |             optional  | 
+| distance    | integer   |             optional  | 
   
 ### Workouts
 
@@ -27,7 +29,7 @@
 |---------------|:---------:|----------------------:|
 | id            |  integer  | not null, primary key |
 | user_id       |  integer  | not null, foreign key |
-| durration     |  integer  |              not null |
+| duration      |  integer  |              not null |
 | distance      |  integer  |              not null |
 | average speed |  integer  |              not null |
 | workout name  |  string   |              optional | 
