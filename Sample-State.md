@@ -33,14 +33,17 @@ entities: {
        duration: integer,
        distance: integer,
        average speed: integer,
-       route: routeId (belongs to relationship is optional)
+       routeId: integer, foreign key (belongs to relationship is optional)
      },  
    routes: {
      1: {
        id: 1,
        userId: 2,
        routeName: "One of my many routes", 
-       workouts: [1, 2] (has many relationship is optional)
+       activity: "biking",
+       description: "I thought of not putting a description here" (optional),
+       distance: 21.5 miles,
+       workoutId: [1, 2] (has many relationship is optional)
      }
    }
  },
