@@ -20,26 +20,26 @@ entities: {
    workouts: {
      1: {
        id: 1,
-       user_id: 1,
-       workout name: "Getting off the couch", 
-       durration: integer,
+       userId: 1,
+       workoutName: "Getting off the couch", 
+       duration: integer,
        distance: integer,
        average speed: integer
      },
      2: {
        id: 2,
-       user_id: 2,
-       workout name: "Feeling the wind in my hair", 
-       durration: integer,
+       userId: 2,
+       workoutName: "Feeling the wind in my hair", 
+       duration: integer,
        distance: integer,
        average speed: integer,
-       route: route_id (belongs to relationship is optional)
+       route: routeId (belongs to relationship is optional)
      },  
    routes: {
      1: {
        id: 1,
-       user_id: 2,
-       route name: "One of my many routes", 
+       userId: 2,
+       routeName: "One of my many routes", 
        workouts: [1, 2] (has many relationship is optional)
      }
    }
